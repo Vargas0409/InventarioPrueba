@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap');
+
+*{
+    padding: 0px;
+    margin: 0px;
+    font-family: 'Roboto Condensed', sans-serif;
+}
+
+.titulo-principal {
+    text-align: center;
+    font-size: 32px;
+    color: #2c3e50;
+    margin-bottom: 20px;
+}
+
+.form-container {
+    max-width: 700px;
+    margin: 0 auto 30px auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.form-agregar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+
+.form-agregar input[type="text"],
+.form-agregar select,
+.form-agregar button,
+.form-agregar a {
+    padding: 8px 12px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+.form-agregar button {
+    background-color: #3498db;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+}
+
+.form-agregar button:hover {
+    background-color: #2980b9;
+}
+
+.btn-regresar {
+    display: inline-block;
+    background-color: #2ecc71;
+    color: #fff;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    text-align: center;
+}
+
+.btn-regresar:hover {
+    background-color: #27ae60;
+}
+
+.tabla-container {
+    overflow-x: auto;
+}
+
+.tabla-stock {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0 auto;
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.tabla-stock th, .tabla-stock td {
+    padding: 12px 15px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.tabla-stock th {
+    background-color: #3498db;
+    color: #fff;
+    font-size: 16px;
+}
+
+.tabla-stock tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.tabla-stock tr:hover {
+    background-color: #f1f1f1;
+}
+
+.stock-bajo {
+    background-color: #fce4e4;
+    color: #e74c3c;
+    font-weight: bold;
+}

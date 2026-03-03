@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap');
+
+*{
+    padding: 0px;
+    margin: 0px;
+    font-family: 'Roboto Condensed', sans-serif;
+}
+
+.titulo-principal {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+.mensaje {
+    text-align: center;
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #27ae60; 
+}
+
+.form-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.form-salida {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 400px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.form-salida input, .form-salida select {
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.form-salida button {
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 12px;
+    border: none;
+    background-color: #e74c3c;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.form-salida button:hover {
+    background-color: #c0392b;
+}
+
+.btn-regresar {
+    display: block;
+    width: 150px;
+    margin: 0 auto;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    background-color: #2ecc71;
+    padding: 10px;
+    border-radius: 12px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn-regresar:hover {
+    background-color: #27ae60;
+}
